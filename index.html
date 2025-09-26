@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda Deportiva</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">Tienda Deportiva</div>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#categorias">Categorías</a>
+      <a href="#novedades">Novedades</a>
+      <a href="#carrito">Carrito</a>
+    </nav>
+  </header>
+
+  <!-- Banner -->
+  <section class="banner" id="inicio">
+    <div class="banner-texto">
+      <h1>Ropa y Accesorios Deportivos</h1>
+      <p>Encuentra todo lo que necesitas para tu deporte favorito</p>
+    </div>
+  </section>
+
+  <!-- Categorías -->
+  <section id="categorias" class="categorias">
+    <h2>Categorías Principales</h2>
+    <div class="grid">
+      <div class="card">Ropa</div>
+      <div class="card">Calzado</div>
+      <div class="card">Accesorios</div>
+    </div>
+  </section>
+
+  <!-- Novedades -->
+  <section id="novedades" class="productos">
+    <h2>Novedades</h2>
+    <div class="grid">
+      <div class="producto">
+        <img src="https://www.marketin.es/la-imagen-del-producto/" alt="Zapatillas">
+        <h3>Zapatillas de Running</h3>
+        <p>$350.000 COP</p>
+        <button onclick="addToCart('Zapatillas de Running', 350000)">Añadir al carrito</button>
+      </div>
+      <div class="producto">
+        <img src="https://www.marketin.es/la-imagen-del-producto/" alt="Camiseta">
+        <h3>Camiseta de Entrenamiento</h3>
+        <p>$80.000 COP</p>
+        <button onclick="addToCart('Camiseta de Entrenamiento', 80000)">Añadir al carrito</button>
+      </div>
+      <div class="producto">
+        <img src="https://www.marketin.es/la-imagen-del-producto/" alt="Pantaloneta">
+        <h3>Pantaloneta de Baloncesto</h3>
+        <p>$95.000 COP</p>
+        <button onclick="addToCart('Pantaloneta de Baloncesto', 95000)">Añadir al carrito</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Carrito -->
+  <section id="carrito" class="carrito">
+    <h2>Carrito de Compras</h2>
+    <ul id="cart-list"></ul>
+    <p id="cart-total">Total: $0 COP</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Tienda Deportiva - Todos los derechos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
